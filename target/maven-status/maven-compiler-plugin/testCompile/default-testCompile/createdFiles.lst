@@ -1,0 +1,8 @@
+com/cloud/omuni_cloud/dbutil/SSHConnectionTest.class
+com/cloud/omuni_cloud/utils/TestReporter$TestStep.class
+com/cloud/omuni_cloud/utils/TestReporter.class
+com/cloud/omuni_cloud/MulesoftOrderFlowTest.class
+com/cloud/omuni_cloud/OrderAndConsignmentStatusTest.class
+com/cloud/omuni_cloud/dbutil/DatabaseConnectionTest.class
+com/cloud/omuni_cloud/OrderApiTest.class
+com/cloud/omuni_cloud/OmuniCloudApplicationTests.class
